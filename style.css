@@ -1,0 +1,96 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #111418; color: #f2f4f6; font-family: 'IBM Plex Sans Thai', sans-serif; font-size: 16px; line-height: 1.6; }
+a { color: #ffb274; }
+h1, h2, h3, legend, .brand, .total { font-family: Kanit, sans-serif; line-height: 1.25; }
+h1 { font-size: clamp(30px, 6vw, 46px); }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+.narrow { max-width: 760px; margin-left: auto; margin-right: auto; }
+.top { border-bottom: 1px solid #2a3139; }
+.top .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-top: 12px; padding-bottom: 12px; }
+.brand { font-size: 20px; font-weight: 700; color: #fff; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+nav a { color: #fff; text-decoration: none; padding: 10px 0; }
+nav a.cta { border: 2px solid #ff8a2a; padding: 8px 18px; }
+.testbar { background: #ffc933; color: #111418; text-align: center; padding: 8px 16px; font-weight: 600; }
+.hero { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding-top: 56px; padding-bottom: 56px; }
+.hero-text { flex: 999 1 320px; }
+.hero h1 { font-size: clamp(36px, 7vw, 66px); margin: 8px 0; }
+.hero h1 span, .status, .total, legend, h3 { color: #ff8a2a; }
+.status { font-weight: 600; margin: 0; }
+.prize { flex: 1 1 300px; border: 2px solid #ff8a2a; padding: 24px; }
+.prize p { margin: 0; }
+.total { font-size: 42px; font-weight: 700; }
+dl { margin: 16px 0 0; }
+dl div { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #2a3139; padding: 8px 0; }
+dd { margin: 0; font-weight: 600; }
+.band { background: #1a1f25; }
+.cols { display: flex; flex-wrap: wrap; gap: 24px 56px; }
+.cols > div { flex: 1 1 320px; min-width: 0; }
+.timeline { list-style: none; padding: 0; }
+.timeline li { border-top: 1px solid #2a3139; padding: 12px 0; }
+.timeline strong { display: block; color: #ff8a2a; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #39424c; }
+.scroll { overflow-x: auto; }
+fieldset { border: 0; border-top: 1px solid #2a3139; margin: 0 0 24px; padding: 16px 0 0; min-width: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+legend { font-size: 22px; padding-right: 12px; }
+label { display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; }
+input, select { width: 100%; min-height: 48px; padding: 8px 12px; background: #111418; color: #f2f4f6; border: 1px solid #6b7580; font: inherit; }
+input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.check { flex-direction: row; justify-content: flex-start; align-items: flex-start; gap: 12px; margin-bottom: 20px; }
+.check input { width: 22px; min-height: 22px; height: 22px; flex: none; margin: 2px 0 0; }
+.privacy { color: #c5ccd4; }
+.button { display: inline-block; min-height: 48px; padding: 10px 28px; background: #ff8a2a; color: #111418; border: 2px solid #ff8a2a; font-family: Kanit, sans-serif; font-size: 18px; font-weight: 700; text-decoration: none; cursor: pointer; }
+.button.plain { background: transparent; color: #fff; }
+form > label { margin-bottom: 16px; }
+.notice { border: 2px solid #ff8a2a; padding: 8px 24px; margin: 24px 0; }
+.notice.success { border-color: #6fd38a; }
+.notice.error { border-color: #ff7b7b; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+details { border: 1px solid #39424c; padding: 8px 16px; margin-bottom: 10px; }
+summary { cursor: pointer; min-height: 32px; }
+.danger { border-color: #ff7b7b; margin-top: 16px; }
+footer { border-top: 1px solid #2a3139; color: #c5ccd4; }
+.testbar { display: block; }
+[hidden] { display: none !important; }
+.trap { position: absolute; left: -9999px; }
+.button:disabled { opacity: .6; cursor: wait; }
+nav a.cta:focus,
+nav a.cta:focus-visible,
+nav a.cta:active {
+  border-color: #ff8a2a;
+  outline: 3px solid #ff8a2a;
+  outline-offset: 2px;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo { height: 44px; width: auto; }
+.logo-hero { max-width: 220px; width: 100%; height: auto; margin-bottom: 16px; }
+.urgent {
+  background: linear-gradient(90deg, #ff6a00, #ffc400);
+  color: #ffffff;
+  text-align: center;
+  font-family: Kanit, sans-serif;
+  font-weight: 800;
+  font-size: clamp(20px, 3.4vw, 30px);
+  padding: 14px 16px;
+  box-shadow: 0 0 24px rgba(255, 138, 42, .55);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .urgent { animation: pulse 1.4s ease-in-out infinite; }
+}
+@keyframes pulse { 50% { opacity: .8; } }
+.crew { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px; }
+.member { border: 1px solid #39424c; background: #1a1f25; padding: 24px 16px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.member span { color: #c5ccd4; }
+.member.featured { border-color: #ff8a2a; }
+.avatar { width: 88px; height: 88px; border-radius: 50%; background: #ff8a2a; color: #111418; font-family: Kanit, sans-serif; font-weight: 700; font-size: 40px; display: grid; place-items: center; margin-bottom: 8px; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+/* ---------- หน้าคณะผู้จัดทำ ---------- */
+.crew { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 36px; }
+.member { border: 1px solid #39424c; background: #1a1f25; padding: 24px 16px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.member.featured { border-color: #ff8a2a; }
+.member .role { color: #c5ccd4; font-size: 15px; }
+.member.featured .role:first-of-type { color: #ff8a2a; font-weight: 600; }
+.avatar { position: relative; width: 120px; height: 120px; border-radius: 50%; overflow: hidden; background: #ff8a2a; color: #111418; font-family: Kanit, sans-serif; font-weight: 700; font-size: 48px; display: grid; place-items: center; margin-bottom: 10px; }
+.avatar span { color: #111418; }
+.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }

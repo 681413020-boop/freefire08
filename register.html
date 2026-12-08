@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สมัครแข่ง | CRRU 2027 E-Sport Championship Free Fire</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700&amp;family=IBM+Plex+Sans+Thai:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+<div class="testbar" id="testbar" hidden>โหมดทดสอบ: ข้อมูลที่กรอกตอนนี้ยังไม่ใช่การสมัครจริง</div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">
+  <img src="image/logo1.png" alt="โลโก้ CRRU 2027 E-Sport Championship" class="logo">
+  <span>CRRU 2027 E-Sport · Free Fire</span>
+</a>
+  <nav>
+    <a href="index.html">หน้าหลัก</a>
+    <a href="index.html#rules">ระเบียบและกติกา</a>
+    <a href="index.html#score">การนับคะแนน</a>
+    <a href="teams.html">ทีมที่สมัคร</a>
+    <a href="team.html">คณะผู้จัดทำ</a>
+    <a class="cta" href="register.html">สมัครแข่ง</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap narrow">
+  <div class="notice" id="message" role="status"><p>กำลังตรวจสอบสถานะการรับสมัคร...</p></div>
+  <form id="form" hidden>
+    <h1>ใบสมัครทีม</h1>
+    <p>ช่องที่มีเครื่องหมาย * ต้องกรอก</p>
+    <fieldset>
+      <legend>ข้อมูลทีม</legend>
+      <label>ประเภททีม *
+        <select name="team_type" required>
+          <option value="">เลือกประเภท</option>
+          <option value="school">ตัวแทนโรงเรียน / วิทยาลัย</option>
+          <option value="free">ทีมอิสระ</option>
+        </select>
+      </label>
+      <label>ชื่อทีม *<input type="text" name="team_name" maxlength="50" required></label>
+      <label>ชื่อโรงเรียน / วิทยาลัย (ทีมโรงเรียนต้องกรอก)<input type="text" name="school" maxlength="150"></label>
+      <label>ชื่ออาจารย์ที่ปรึกษา หรือผู้จัดการทีม *<input type="text" name="advisor_name" maxlength="100" required></label>
+      <label>เบอร์โทรผู้รับรอง *<input type="tel" name="advisor_phone" maxlength="12" required></label>
+      <label>เบอร์โทรหัวหน้าทีม (ผู้เล่นคนที่ 1) *<input type="tel" name="captain_phone" maxlength="12" required></label>
+      <label>ชื่อ Discord ของหัวหน้าทีม *<input type="text" name="discord" maxlength="50" required></label>
+    </fieldset>
+    <fieldset>
+      <legend>ผู้เล่นคนที่ 1 (หัวหน้าทีม)</legend>
+      <label>ชื่อ-นามสกุลจริง *<input type="text" name="name1" maxlength="100" required></label>
+      <label>ชื่อในเกม *<input type="text" name="ign1" maxlength="50" required></label>
+      <label>UID *<input type="text" name="uid1" inputmode="numeric" pattern="[0-9]{6,15}" maxlength="15" required></label>
+      <label>เลเวล (ขั้นต่ำ 20) *<input type="number" name="level1" min="20" max="100" required></label>
+      <label>ระดับชั้น *
+        <select name="edu1" required>
+          <option value="">เลือกระดับชั้น</option>
+          <option>ม.4</option>
+          <option>ม.5</option>
+          <option>ม.6</option>
+          <option>ปวช.1</option>
+          <option>ปวช.2</option>
+          <option>ปวช.3</option>
+        </select>
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>ผู้เล่นคนที่ 2</legend>
+      <label>ชื่อ-นามสกุลจริง *<input type="text" name="name2" maxlength="100" required></label>
+      <label>ชื่อในเกม *<input type="text" name="ign2" maxlength="50" required></label>
+      <label>UID *<input type="text" name="uid2" inputmode="numeric" pattern="[0-9]{6,15}" maxlength="15" required></label>
+      <label>เลเวล (ขั้นต่ำ 20) *<input type="number" name="level2" min="20" max="100" required></label>
+      <label>ระดับชั้น *
+        <select name="edu2" required>
+          <option value="">เลือกระดับชั้น</option>
+          <option>ม.4</option>
+          <option>ม.5</option>
+          <option>ม.6</option>
+          <option>ปวช.1</option>
+          <option>ปวช.2</option>
+          <option>ปวช.3</option>
+        </select>
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>ผู้เล่นคนที่ 3</legend>
+      <label>ชื่อ-นามสกุลจริง *<input type="text" name="name3" maxlength="100" required></label>
+      <label>ชื่อในเกม *<input type="text" name="ign3" maxlength="50" required></label>
+      <label>UID *<input type="text" name="uid3" inputmode="numeric" pattern="[0-9]{6,15}" maxlength="15" required></label>
+      <label>เลเวล (ขั้นต่ำ 20) *<input type="number" name="level3" min="20" max="100" required></label>
+      <label>ระดับชั้น *
+        <select name="edu3" required>
+          <option value="">เลือกระดับชั้น</option>
+          <option>ม.4</option>
+          <option>ม.5</option>
+          <option>ม.6</option>
+          <option>ปวช.1</option>
+          <option>ปวช.2</option>
+          <option>ปวช.3</option>
+        </select>
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>ผู้เล่นคนที่ 4</legend>
+      <label>ชื่อ-นามสกุลจริง *<input type="text" name="name4" maxlength="100" required></label>
+      <label>ชื่อในเกม *<input type="text" name="ign4" maxlength="50" required></label>
+      <label>UID *<input type="text" name="uid4" inputmode="numeric" pattern="[0-9]{6,15}" maxlength="15" required></label>
+      <label>เลเวล (ขั้นต่ำ 20) *<input type="number" name="level4" min="20" max="100" required></label>
+      <label>ระดับชั้น *
+        <select name="edu4" required>
+          <option value="">เลือกระดับชั้น</option>
+          <option>ม.4</option>
+          <option>ม.5</option>
+          <option>ม.6</option>
+          <option>ปวช.1</option>
+          <option>ปวช.2</option>
+          <option>ปวช.3</option>
+        </select>
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>ตัวสำรอง (ถ้าไม่มี ให้เว้นว่างทั้งหมด)</legend>
+      <label>ชื่อ-นามสกุลจริง<input type="text" name="name5" maxlength="100"></label>
+      <label>ชื่อในเกม<input type="text" name="ign5" maxlength="50"></label>
+      <label>UID<input type="text" name="uid5" inputmode="numeric" pattern="[0-9]{6,15}" maxlength="15"></label>
+      <label>เลเวล (ขั้นต่ำ 20)<input type="number" name="level5" min="20" max="100"></label>
+      <label>ระดับชั้น
+        <select name="edu5">
+          <option value="">เลือกระดับชั้น</option>
+          <option>ม.4</option>
+          <option>ม.5</option>
+          <option>ม.6</option>
+          <option>ปวช.1</option>
+          <option>ปวช.2</option>
+          <option>ปวช.3</option>
+        </select>
+      </label>
+    </fieldset>
+    <label class="trap" aria-hidden="true">ไม่ต้องกรอก<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    <p class="privacy">ข้อมูลที่กรอกจะถูกเก็บใน Google Sheets ของทีมงาน ใช้เพื่อตรวจสอบคุณสมบัติ ติดต่อ และจัดการแข่งขันนี้เท่านั้น
+      หน้าเว็บสาธารณะแสดงเฉพาะชื่อทีมและชื่อโรงเรียน หากต้องการแก้ไขหรือลบข้อมูล ให้ติดต่อทีมงาน</p>
+    <label class="check"><input type="checkbox" name="accept" value="1" required>
+      <span>สมาชิกทุกคนยอมรับกติกาและยินยอมให้ใช้ข้อมูลตามข้างต้น และอาจารย์ที่ปรึกษาหรือผู้จัดการทีมรับรองทีมนี้แล้ว *</span></label>
+    <div class="notice error" id="errors" role="alert" hidden></div>
+    <button type="submit" class="button" id="send">ส่งใบสมัคร</button>
+  </form>
+</div>
+</main>
+<footer><div class="wrap">
+  <p><strong>CRRU 2027 E-Sport Championship Free Fire</strong></p>
+  <p>ประธานจัดการแข่งขัน: นายกฤษฎ์ วชิรมโนวาทย์</p>
+  <p id="discord" hidden><a target="_blank" rel="noopener">เข้าร่วม Discord ของการแข่งขัน</a></p>
+</div></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
